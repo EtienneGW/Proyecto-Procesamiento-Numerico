@@ -18,6 +18,7 @@ SALIDA = BASE / "entrega" / "Proyecto_Ley_de_Moore.zip"
 
 ARCHIVOS = [
     "README.md",
+    "GUIA_DE_ESTUDIO.md",
     "requirements.txt",
     "src/moore.py",
     "src/generar_informe.py",

@@ -18,7 +18,8 @@ Marquen cada tarea con `[x]` cuando esté lista.
 - [x] Correos de los 6 autores agregados en una sola línea debajo de los nombres
 - [x] `requirements.txt` con las versiones exactas de las librerías
 - [x] Confirmado: el enunciado pide PDF (no LaTeX), código Python y datos, todo por SAVIO
-- [x] Script `src/preparar_entrega.py` y ZIP `entrega/Proyecto_Ley_de_Moore.zip` (16 archivos, verificado)
+- [x] Script `src/preparar_entrega.py` y ZIP `entrega/Proyecto_Ley_de_Moore.zip` (17 archivos, verificado)
+- [x] `GUIA_DE_ESTUDIO.md` con contexto, métodos, pruebas, resultados y preguntas tipo examen
 
 ## 1. Repositorio
 

@@ -4,6 +4,8 @@
 
 Proyecto final de Procesamiento Numérico · Universidad Tecnológica de Bolívar
 
+> Guía de estudio para los integrantes: [`GUIA_DE_ESTUDIO.md`](GUIA_DE_ESTUDIO.md)
+
 ## Descripción
 
 Este proyecto estudia cómo ha crecido el número de transistores por microprocesador desde 1971 y comprueba, con métodos numéricos, si ese crecimiento sigue la Ley de Moore (la cantidad de transistores de un chip se duplica aproximadamente cada 2 años).
@@ -157,6 +159,7 @@ Paquete preparado en `entrega/Proyecto_Ley_de_Moore.zip`:
 | `informe/Informe_Ley_de_Moore.pdf` | Informe de 6 páginas exportado desde el DOCX | PDF con el análisis completo (requisito 3) |
 | `informe/resultados.json` | Cifras usadas por el informe | Permite verificar el informe |
 | `README.md` | Instrucciones, fuentes e integrantes | Documentación del trabajo |
+| `GUIA_DE_ESTUDIO.md` | Explicación sencilla y detallada del proyecto | Material de estudio del equipo |
 
 `PENDIENTES.md` es control interno del equipo y no se incluye en el ZIP. Para regenerar el paquete:
 
