@@ -1,0 +1,15 @@
+chip,anio,metrica,valor,unidad,frecuencia_mhz,fuente_url,fecha_consulta
+Intel 8048,1976,SRAM,64,bytes,6,https://archive.org/stream/bitsavers_intel80489sersManualJul78_18547955/9800270D_MCS-48_Family_Users_Manual_Jul78_djvu.txt,2026-11-28
+Intel 8051,1980,SRAM,128,bytes,12,https://archive.org/stream/bitsavers_intel8051M1_25397633/MCS-51_Users_Manual_Jan81_djvu.txt,2026-11-28
+Motorola MC68HC11A8,1985,SRAM,256,bytes,2,https://users.ece.utexas.edu/~valvano/Datasheets/6811techref.pdf,2026-11-28
+Microchip PIC16F84,1998,SRAM,68,bytes,10,https://ww1.microchip.com/downloads/en/DeviceDoc/35007b.pdf,2026-11-28
+Atmel ATtiny85,2005,SRAM,512,bytes,20,https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf,2026-11-28
+Microchip PIC18F4550,2005,SRAM,2048,bytes,48,https://ww1.microchip.com/downloads/en/devicedoc/39632e.pdf,2026-11-28
+Atmel ATmega328P,2006,SRAM,2048,bytes,20,https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf,2026-11-28
+STMicroelectronics STM32F103CB,2007,SRAM,20480,bytes,72,https://www.mouser.com/datasheet/2/389/stm32f103c8t6-1612245.pdf,2026-11-28
+TI MSP430G2553,2010,SRAM,512,bytes,16,https://www.ti.com/product/MSP430G2553,2026-11-28
+STMicroelectronics STM32F401CB,2013,SRAM,65536,bytes,84,https://www.mouser.com/datasheet/2/389/stm32f401cb-1612248.pdf,2026-11-28
+Microchip ATSAMD21G18,2013,SRAM,32768,bytes,48,https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/SAM-D21-DA1-Family-Data-Sheet-DS40001882H.pdf,2026-11-28
+Espressif ESP32,2016,SRAM,532480,bytes,240,https://documentation.espressif.com/esp32_datasheet_en.pdf,2026-11-28
+Espressif ESP32-C3,2020,SRAM,409600,bytes,160,https://espressif.com/en/news/ESP32_C3,2026-11-28
+Raspberry Pi RP2040,2021,SRAM,270336,bytes,133,https://www.raspberrypi.com/products/rp2040/specifications/,2026-11-28

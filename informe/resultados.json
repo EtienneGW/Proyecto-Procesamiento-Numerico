@@ -1,0 +1,70 @@
+{
+  "n_observaciones": 39,
+  "rango_anios": [
+    1971.0,
+    2021.0
+  ],
+  "anios_faltantes": 12,
+  "duplicados": 12,
+  "a": -681.2401692404837,
+  "b": 0.349452463943328,
+  "a_polyfit": -681.2401692405173,
+  "b_polyfit": 0.34945246394334495,
+  "diferencia_a": 3.353761712787673e-11,
+  "diferencia_b": 1.6930901125533637e-14,
+  "T": 1.9835235177290251,
+  "error_T": 0.8238241135487434,
+  "T_unicos": 2.006090953675471,
+  "n_unicos": 27,
+  "segmentacion": {
+    "corte": 2005,
+    "n_temprano": 23,
+    "n_tardio": 16,
+    "T_temprano": 2.013168132441041,
+    "T_tardio": 2.2333151133376985
+  },
+  "interpolacion": {
+    "modelo": {
+      "real": 21673922.0,
+      "estimado": 33481585.005222328,
+      "absoluto": 11807663.005222328,
+      "relativo": 0.5447866336892017,
+      "porcentual": 54.47866336892017
+    },
+    "lagrange": {
+      "real": 21673922.0,
+      "estimado": 25141466.34591025,
+      "absoluto": 3467544.345910251,
+      "relativo": 0.1599869348016594,
+      "porcentual": 15.99869348016594
+    },
+    "nodos": [
+      1997.0,
+      1998.0,
+      2000.0,
+      2001.0
+    ]
+  },
+  "integracion": {
+    "lim_inf": 1971.0,
+    "lim_sup": 2021.0,
+    "n_subintervalos": 50,
+    "exacta": 206723523324.4426,
+    "trapecio": 208822959229.9424,
+    "simpson": 206740404043.69193,
+    "numpy": 208822959229.9424,
+    "scipy": 206740404043.69193,
+    "trapecio_datos": 187142767851.0409,
+    "error_trapecio": 1.0155766850997667,
+    "error_simpson": 0.00816584343081031,
+    "error_trapecio_datos": 9.471953243884418
+  },
+  "embebidos": {
+    "n_chips": 14,
+    "a": -377.6101323291951,
+    "b": 0.1925886210259563,
+    "T": 3.599107656866839,
+    "diferencia_T": 1.615584139137814,
+    "error_vs_sistemas": 81.45021345587715
+  }
+}

@@ -1,0 +1,141 @@
+# Proyecto-Procesamiento-Numerico
+
+**Ley de Moore: transistores por procesador a través de los años**
+
+Proyecto final de Procesamiento Numérico · Universidad Tecnológica de Bolívar
+
+## Descripción
+
+Este proyecto estudia cómo ha crecido el número de transistores por microprocesador desde 1971 y comprueba, con métodos numéricos, si ese crecimiento sigue la Ley de Moore (la cantidad de transistores de un chip se duplica aproximadamente cada 2 años).
+
+Además, se compara la tendencia de los procesadores de propósito general (enfoque de Ingeniería de Sistemas) con la de los microcontroladores y procesadores embebidos (enfoque de Ingeniería Mecatrónica), usando SRAM en el chip como métrica verificable.
+
+## Preguntas que responde el proyecto
+
+- ¿Cuál es el tiempo real de duplicación de los transistores según los datos?
+- ¿Qué error tiene el modelo al estimar un año que no se usó en el ajuste?
+- ¿Cuál es el área bajo la curva en un periodo y qué error tienen el trapecio y Simpson?
+- ¿Crecen igual los procesadores de propósito general y los embebidos?
+
+## Métodos numéricos
+
+| Tema | Uso en el proyecto | Valor de referencia |
+|---|---|---|
+| Ajuste por mínimos cuadrados | Se linealiza con ln N y se ajusta una recta; el tiempo de duplicación es T = ln(2)/b | `np.polyfit` y los 2 años de Moore |
+| Interpolación (Lagrange o Newton) | Se retira un año real, se estima y se calcula el error | Dato real del año retirado |
+| Integración numérica (trapecio y Simpson 1/3) | Área bajo la curva (unidad: transistores-año) | Integral exacta del modelo, `np.trapezoid` y `scipy.integrate.simpson` |
+
+En todos los casos se reportan el error absoluto, el relativo y el porcentual.
+
+## Datos
+
+### Procesadores de propósito general (Ingeniería de Sistemas)
+
+- **Archivo:** `data/transistors-per-microprocessor.csv`
+- **Fuente:** Our World in Data (OWID), "Moore's law: The number of transistors per microprocessor".
+- **Fuente original:** Rupp, K. (2022). *Microprocessor Trend Data*.
+- **Enlace:** https://ourworldindata.org/grapher/transistors-per-microprocessor
+- **Fecha de descarga:** 20 de noviembre de 2026.
+- **Contenido:** 39 observaciones entre 1971 y 2021, con años irregulares (no todos los años están presentes). Columnas: `entity`, `code`, `year`, `transistors`.
+- **Origen:** no hay medición propia; los datos son recopilados por terceros y procesados por OWID.
+
+**Cita sugerida:**
+Rupp (2022) – processed by Our World in Data. "Moore's law: The number of transistors per microprocessor" [dataset]. Rupp, "Microprocessor Trend Data" [original data]. Recuperado el 20 de noviembre de 2026 de https://ourworldindata.org/grapher/transistors-per-microprocessor
+
+**Tratamiento de valores repetidos:** hay años consecutivos con el mismo valor de transistores. El ajuste principal usa todos los puntos, y se hace una prueba de sensibilidad conservando solo el año más antiguo de cada valor distinto. La decisión y sus resultados se documentan en el informe.
+
+### Procesadores embebidos (Ingeniería Mecatrónica)
+
+- **Archivo:** `data/procesadores_embebidos.csv`
+- **Columnas:** `chip`, `anio`, `metrica`, `valor`, `unidad`, `frecuencia_mhz`, `fuente_url`, `fecha_consulta`.
+- **Métrica:** memoria SRAM en el chip (bytes), con frecuencia máxima (MHz) como respaldo. No se usan transistores porque no se encontraron fuentes citables para todos los microcontroladores.
+- **Regla:** cada dato tiene URL de fuente verificable (datasheet del fabricante o referencia citada) y fecha de consulta (28/11/2026). No se incluyen cifras sin fuente.
+- **Limitación:** SRAM es capacidad de almacenamiento, no densidad de transistores; la comparación con la serie de OWID es tendencial, no directa.
+
+## Estructura del repositorio
+
+```
+Proyecto-Procesamiento-Numerico/
+├── data/
+│   ├── transistors-per-microprocessor.csv
+│   └── procesadores_embebidos.csv
+├── src/
+│   ├── moore.py             # análisis numérico, gráficas y llamada al informe
+│   └── generar_informe.py   # construcción del PDF con reportlab
+├── figuras/                 # 6 gráficas en PNG
+├── informe/
+│   ├── Informe_Ley_de_Moore.pdf
+│   └── resultados.json      # cifras usadas por el PDF
+├── PENDIENTES.md
+├── README.md
+└── .gitignore
+```
+
+## Requisitos
+
+- Python 3.9 o superior
+- Librerías: `numpy`, `pandas`, `matplotlib`, `scipy`, `reportlab`
+
+```bash
+pip install numpy pandas matplotlib scipy reportlab
+```
+
+## Cómo ejecutar
+
+El código principal está en `src/moore.py` y genera todo automáticamente:
+
+```bash
+python src/moore.py
+```
+
+Salidas:
+
+- Gráficas en `figuras/`
+- Resultados numéricos en `informe/resultados.json`
+- Informe en `informe/Informe_Ley_de_Moore.pdf`
+
+## Resultados principales
+
+Los valores exactos se imprimen al ejecutar el programa y se guardan en `informe/resultados.json`; el informe PDF los reproduce con sus errores porcentuales.
+
+| Magnitud | Sistemas (transistores) | Mecatrónica (SRAM) |
+|---|---|---|
+| Pendiente b de ln N | 0.349452 | 0.192589 |
+| Tiempo de duplicación T | 1.984 años | 3.599 años (14 chips) |
+| Error de T vs. 2 años | 0.82 % | 81.45 % frente a la serie de sistemas |
+| T antes / después de 2005 | 2.013 / 2.233 años | — |
+| Error de interpolación (modelo / Lagrange) | 54.48 % / 16.00 % | — |
+| Error de trapecio / Simpson | 1.016 % / 0.0082 % | — |
+
+Estas cifras se recalculan automáticamente al ejecutar `python src/moore.py`.
+
+## Integrantes y tareas
+
+| Integrante | Carrera | Tarea |
+|---|---|---|
+| (nombre) | Ing. de Sistemas | Descarga, limpieza y descripción de los datos de OWID |
+| (nombre) | Ing. de Sistemas | Mínimos cuadrados, tiempo de duplicación y segmentación por épocas |
+| (nombre) | Ing. Mecatrónica | Dataset de procesadores embebidos y su ajuste |
+| (nombre) | Ing. Mecatrónica | Interpolación del año retirado e integración numérica |
+| (nombre) | Ing. de Sistemas | Gráficas, marco teórico, justificación y objetivos |
+
+El análisis de resultados, las conclusiones y la revisión final se hacen entre todos. **Pendiente:** reemplazar `(nombre)` por los integrantes reales.
+
+## Entrega
+
+La entrega se hace únicamente por SAVIO, antes de la fecha límite (confirmar con el profesor), e incluye:
+
+1. Programa en Python documentado.
+2. Los datos utilizados (ambos CSV y sus fuentes).
+3. PDF con el análisis completo (`informe/Informe_Ley_de_Moore.pdf`).
+
+## Flujo de trabajo con Git
+
+```bash
+git pull origin main          # traer cambios antes de empezar
+git add .
+git commit -m "Descripción del cambio"
+git push origin main
+```
+
+Para evitar conflictos, cada integrante trabaja en su propio archivo o en una rama separada.
