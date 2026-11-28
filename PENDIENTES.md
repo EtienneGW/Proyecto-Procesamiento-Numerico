@@ -20,7 +20,7 @@ Marquen cada tarea con `[x]` cuando esté lista.
 - [x] Crear la carpeta del proyecto y copiar el README
 - [x] Ejecutar `git init`, `git add .`, `git commit`, `git branch -M main`
 - [x] Conectar con `git remote add origin https://github.com/EtienneGW/Proyecto-Procesamiento-Numerico.git`
-- [ ] Subir con `git push -u origin main` (requiere revisar historias divergentes: el remoto tiene un commit inicial propio)
+- [x] Subir con `git push -u origin main` (se integró el commit inicial del remoto mediante un commit de merge)
 - [ ] Agregar a los demás integrantes como colaboradores (Settings, Collaborators) — paso manual en GitHub
 - [x] Crear el `.gitignore`
 - [ ] Reemplazar los nombres de los integrantes en el README y en el informe (faltan los nombres reales)
