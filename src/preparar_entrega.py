@@ -24,6 +24,7 @@ ARCHIVOS = [
     "src/preparar_entrega.py",
     "data/transistors-per-microprocessor.csv",
     "data/procesadores_embebidos.csv",
+    "informe/Informe_Ley_de_Moore.docx",
     "informe/Informe_Ley_de_Moore.pdf",
     "informe/resultados.json",
 ]

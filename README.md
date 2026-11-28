@@ -65,8 +65,9 @@ Proyecto-Procesamiento-Numerico/
 │   └── preparar_entrega.py  # empaquetado para SAVIO
 ├── figuras/                 # 6 gráficas en PNG
 ├── informe/
-│   ├── Informe_Ley_de_Moore.pdf
-│   └── resultados.json      # cifras usadas por el PDF
+│   ├── Informe_Ley_de_Moore.docx  # informe final adaptado (formato IEEE)
+│   ├── Informe_Ley_de_Moore.pdf   # exportado desde el DOCX con Word
+│   └── resultados.json            # cifras usadas por el informe
 ├── entrega/
 │   └── Proyecto_Ley_de_Moore.zip  # paquete listo para SAVIO
 ├── PENDIENTES.md
@@ -86,7 +87,7 @@ pip install -r requirements.txt
 
 ## Cómo ejecutar
 
-El código principal está en `src/moore.py` y genera todo automáticamente:
+El código principal está en `src/moore.py` y genera el análisis automáticamente:
 
 ```bash
 python src/moore.py
@@ -96,11 +97,22 @@ Salidas:
 
 - Gráficas en `figuras/`
 - Resultados numéricos en `informe/resultados.json`
-- Informe en `informe/Informe_Ley_de_Moore.pdf`
+- `informe/Informe_autogenerado.pdf`: informe de respaldo generado por `reportlab` (ignorado por Git). **No sobrescribe el informe final.**
+
+El informe final es `informe/Informe_Ley_de_Moore.docx`, adaptado al formato pedido y exportado a `informe/Informe_Ley_de_Moore.pdf` desde Word. Para regenerar esa exportación:
+
+```powershell
+$word = New-Object -ComObject Word.Application
+$word.Visible = $false
+$doc = $word.Documents.Open("informe\Informe_Ley_de_Moore.docx")
+$doc.ExportAsFixedFormat("informe\Informe_Ley_de_Moore.pdf", 17)
+$doc.Close($false)
+$word.Quit()
+```
 
 ## Resultados principales
 
-Los valores exactos se imprimen al ejecutar el programa y se guardan en `informe/resultados.json`; el informe PDF los reproduce con sus errores porcentuales.
+Los valores exactos se imprimen al ejecutar el programa y se guardan en `informe/resultados.json`; el informe DOCX/PDF los reproduce con sus errores porcentuales.
 
 | Magnitud | Sistemas (transistores) | Mecatrónica (SRAM) |
 |---|---|---|
@@ -135,14 +147,15 @@ Paquete preparado en `entrega/Proyecto_Ley_de_Moore.zip`:
 | Archivo/carpeta | Qué contiene | ¿Por qué se incluye |
 |---|---|---|
 | `src/moore.py` | Análisis numérico, gráficas y llamada al informe | Programa documentado (requisito 1) |
-| `src/generar_informe.py` | Construcción del PDF desde los resultados | Programa documentado (requisito 1) |
+| `src/generar_informe.py` | Construcción del PDF de respaldo desde los resultados | Programa documentado (requisito 1) |
 | `src/preparar_entrega.py` | Generación reproducible del ZIP | Complemento del programa |
 | `requirements.txt` | Versiones exactas de las librerías | Permite reproducir el entorno |
 | `data/transistors-per-microprocessor.csv` | Serie de OWID/Rupp | Datos utilizados (requisito 2) |
 | `data/procesadores_embebidos.csv` | 14 chips con datasheet y fecha de consulta | Datos utilizados (requisito 2) |
 | `figuras/*.png` | 6 gráficas generadas por el código | Respaldan el PDF |
-| `informe/Informe_Ley_de_Moore.pdf` | Informe de 9 páginas | PDF con el análisis completo (requisito 3) |
-| `informe/resultados.json` | Cifras usadas por el PDF | Permite verificar el informe |
+| `informe/Informe_Ley_de_Moore.docx` | Informe editable adaptado al formato pedido | Fuente del informe final |
+| `informe/Informe_Ley_de_Moore.pdf` | Informe de 6 páginas exportado desde el DOCX | PDF con el análisis completo (requisito 3) |
+| `informe/resultados.json` | Cifras usadas por el informe | Permite verificar el informe |
 | `README.md` | Instrucciones, fuentes e integrantes | Documentación del trabajo |
 
 `PENDIENTES.md` es control interno del equipo y no se incluye en el ZIP. Para regenerar el paquete:
@@ -151,6 +164,8 @@ Paquete preparado en `entrega/Proyecto_Ley_de_Moore.zip`:
 python src/moore.py
 python src/preparar_entrega.py
 ```
+
+Si editas el DOCX, vuelve a exportarlo a PDF con el comando de PowerShell mostrado arriba y luego ejecuta `python src/preparar_entrega.py`.
 
 ## Flujo de trabajo con Git
 

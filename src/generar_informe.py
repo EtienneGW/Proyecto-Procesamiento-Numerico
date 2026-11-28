@@ -102,7 +102,7 @@ def extraer_funciones(nombres: list[str]) -> str:
 
 
 def generar(r: dict) -> Path:
-    """Escribe informe/Informe_Ley_de_Moore.pdf y devuelve su ruta."""
+    """Escribe informe/Informe_autogenerado.pdf y devuelve su ruta."""
     e = r["embebidos"]
     i = r["interpolacion"]
     g = r["integracion"]
@@ -389,7 +389,8 @@ def generar(r: dict) -> Path:
             "trapecio", "simpson", "trapecio_irregular", "lagrange",
         ]), est["codigo"]))
 
-    ruta_pdf = INFORME / "Informe_Ley_de_Moore.pdf"
+    # Salida de respaldo: no sobrescribe el informe final exportado desde el DOCX.
+    ruta_pdf = INFORME / "Informe_autogenerado.pdf"
     documento = SimpleDocTemplate(
         str(ruta_pdf), pagesize=A4,
         leftMargin=2 * cm, rightMargin=2 * cm,

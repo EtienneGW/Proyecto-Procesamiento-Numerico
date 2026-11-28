@@ -13,10 +13,12 @@ Marquen cada tarea con `[x]` cuando esté lista.
 - [x] Revisión del CSV de OWID: 39 filas, 12 años ausentes, 12 valores repetidos
 - [x] Decisión sobre duplicados documentada: ajuste con todos los puntos + sensibilidad con un punto por valor distinto
 - [x] Código en Python (`src/moore.py`) con mínimos cuadrados propios, validación, T, sensibilidad, segmentación, interpolación e integración
-- [x] Generación automática de gráficas y del PDF (`src/generar_informe.py`)
+- [x] Generación automática de gráficas y del PDF de respaldo (`src/generar_informe.py`)
+- [x] Informe adaptado al formato pedido en `informe/Informe_Ley_de_Moore.docx` y exportado a PDF con Word
+- [x] Correos de los 6 autores agregados en una sola línea debajo de los nombres
 - [x] `requirements.txt` con las versiones exactas de las librerías
 - [x] Confirmado: el enunciado pide PDF (no LaTeX), código Python y datos, todo por SAVIO
-- [x] Script `src/preparar_entrega.py` y ZIP `entrega/Proyecto_Ley_de_Moore.zip` (15 archivos, verificado)
+- [x] Script `src/preparar_entrega.py` y ZIP `entrega/Proyecto_Ley_de_Moore.zip` (16 archivos, verificado)
 
 ## 1. Repositorio
 
@@ -69,6 +71,8 @@ Marquen cada tarea con `[x]` cuando esté lista.
 
 ## 5. PDF final
 
+- [x] Adaptación del informe al formato solicitado (DOCX → PDF)
+- [x] Correos de los autores en el orden del documento
 - [x] Descripción del problema
 - [x] Marco teórico
 - [x] Justificación
@@ -86,7 +90,7 @@ Marquen cada tarea con `[x]` cuando esté lista.
 
 - [ ] Confirmar la fecha límite con el profesor
 - [ ] Confirmar con el profesor que se permite el equipo de 6 integrantes (el enunciado menciona hasta 3)
-- [x] Reunir el PDF, el código y los datos (ambos CSV) en `entrega/Proyecto_Ley_de_Moore.zip`
+- [x] Reunir PDF exportado, DOCX, código y datos (ambos CSV) en `entrega/Proyecto_Ley_de_Moore.zip`
 - [ ] Subir todo por SAVIO (no se acepta por correo, Teams ni WhatsApp)
 
 ## Reparto
