@@ -23,7 +23,7 @@ Marquen cada tarea con `[x]` cuando esté lista.
 - [x] Subir con `git push -u origin main` (se integró el commit inicial del remoto mediante un commit de merge)
 - [ ] Agregar a los demás integrantes como colaboradores (Settings, Collaborators) — paso manual en GitHub
 - [x] Crear el `.gitignore`
-- [ ] Reemplazar los nombres de los integrantes en el README y en el informe (faltan los nombres reales)
+- [x] Reemplazar los nombres de los integrantes en el README y en el informe
 
 ## 2. Datos
 
@@ -82,7 +82,7 @@ Marquen cada tarea con `[x]` cuando esté lista.
 ## 6. Entrega por SAVIO
 
 - [ ] Confirmar la fecha límite con el profesor
-- [ ] Confirmar si se permite un equipo de 5-6 integrantes (el enunciado menciona hasta 3)
+- [ ] Confirmar con el profesor que se permite el equipo de 6 integrantes (el enunciado menciona hasta 3)
 - [ ] Reunir el PDF, el código y los datos (ambos CSV)
 - [ ] Subir todo por SAVIO (no se acepta por correo, Teams ni WhatsApp)
 
@@ -90,10 +90,11 @@ Marquen cada tarea con `[x]` cuando esté lista.
 
 | Integrante | Carrera | Tarea |
 |---|---|---|
-| (nombre) | Sistemas | Descarga, limpieza y descripción de los datos de OWID |
-| (nombre) | Sistemas | Mínimos cuadrados, tiempo de duplicación y segmentación |
-| (nombre) | Mecatrónica | Dataset embebido y su ajuste |
-| (nombre) | Mecatrónica | Interpolación e integración numérica |
-| (nombre) | Sistemas | Gráficas, marco teórico, justificación y objetivos |
+| Nerlis Otero | Sistemas | Descarga, limpieza y descripción de los datos de OWID |
+| Mark Pastrana | Sistemas | Mínimos cuadrados, tiempo de duplicación y segmentación |
+| Jose Vega | Sistemas | Gráficas, marco teórico, justificación y objetivos |
+| Pedro Pallares | Sistemas | Validación, sensibilidad e integración numérica |
+| Luis Padilla | Mecatrónica | Dataset embebido y su ajuste |
+| Josue Arrieta | Mecatrónica | Interpolación del año retirado y análisis de errores |
 
-Análisis de resultados, conclusiones y revisión final: todos.
+Análisis de resultados, conclusiones y revisión final: los seis integrantes.

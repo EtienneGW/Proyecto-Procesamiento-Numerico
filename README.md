@@ -113,13 +113,14 @@ Estas cifras se recalculan automáticamente al ejecutar `python src/moore.py`.
 
 | Integrante | Carrera | Tarea |
 |---|---|---|
-| (nombre) | Ing. de Sistemas | Descarga, limpieza y descripción de los datos de OWID |
-| (nombre) | Ing. de Sistemas | Mínimos cuadrados, tiempo de duplicación y segmentación por épocas |
-| (nombre) | Ing. Mecatrónica | Dataset de procesadores embebidos y su ajuste |
-| (nombre) | Ing. Mecatrónica | Interpolación del año retirado e integración numérica |
-| (nombre) | Ing. de Sistemas | Gráficas, marco teórico, justificación y objetivos |
+| Nerlis Otero | Ing. de Sistemas | Descarga, limpieza y descripción de los datos de OWID |
+| Mark Pastrana | Ing. de Sistemas | Mínimos cuadrados, tiempo de duplicación y segmentación por épocas |
+| Jose Vega | Ing. de Sistemas | Gráficas, marco teórico, justificación y objetivos |
+| Pedro Pallares | Ing. de Sistemas | Validación, sensibilidad e integración numérica |
+| Luis Padilla | Ing. Mecatrónica | Dataset de procesadores embebidos y su ajuste |
+| Josue Arrieta | Ing. Mecatrónica | Interpolación del año retirado y análisis de errores |
 
-El análisis de resultados, las conclusiones y la revisión final se hacen entre todos. **Pendiente:** reemplazar `(nombre)` por los integrantes reales.
+El análisis de resultados, las conclusiones y la revisión final se hacen entre los seis integrantes. Equipo conformado por 4 estudiantes de Sistemas y 2 de Mecatrónica.
 
 ## Entrega
 

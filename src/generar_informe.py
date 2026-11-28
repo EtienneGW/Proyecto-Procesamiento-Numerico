@@ -133,15 +133,17 @@ def generar(r: dict) -> Path:
     historia.append(Spacer(1, 0.7 * cm))
     historia.append(tabla([
         ["Integrante", "Carrera", "Tarea"],
-        ["(nombre)", "Ing. de Sistemas", "Descarga, limpieza y datos de OWID"],
-        ["(nombre)", "Ing. de Sistemas", "Minimos cuadrados, duplicacion y epocas"],
-        ["(nombre)", "Ing. Mecatronica", "Dataset de embebidos y su ajuste"],
-        ["(nombre)", "Ing. Mecatronica", "Interpolacion e integracion"],
-        ["(nombre)", "Ing. de Sistemas", "Graficas, marco teorico y objetivos"],
+        ["Nerlis Otero", "Ing. de Sistemas", "Descarga, limpieza y datos de OWID"],
+        ["Mark Pastrana", "Ing. de Sistemas", "Minimos cuadrados, duplicacion y epocas"],
+        ["Jose Vega", "Ing. de Sistemas", "Graficas, marco teorico y objetivos"],
+        ["Pedro Pallares", "Ing. de Sistemas", "Validacion, sensibilidad e integracion"],
+        ["Luis Padilla", "Ing. Mecatronica", "Dataset de embebidos y su ajuste"],
+        ["Josue Arrieta", "Ing. Mecatronica", "Interpolacion y analisis de errores"],
     ], [3.2 * cm, 4.2 * cm, 9.2 * cm]))
     historia.append(Spacer(1, 0.5 * cm))
-    P("Analisis de resultados, conclusiones y revision final: todos los integrantes. "
-      "Los nombres deben completarse con los integrantes reales antes de la entrega.")
+    P("Equipo conformado por 4 estudiantes de Ingenieria de Sistemas y 2 de "
+      "Ingenieria Mecatronica. Analisis de resultados, conclusiones y revision "
+      "final: los seis integrantes.")
     historia.append(PageBreak())
 
     # --- 1 ---
