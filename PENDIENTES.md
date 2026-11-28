@@ -14,6 +14,9 @@ Marquen cada tarea con `[x]` cuando esté lista.
 - [x] Decisión sobre duplicados documentada: ajuste con todos los puntos + sensibilidad con un punto por valor distinto
 - [x] Código en Python (`src/moore.py`) con mínimos cuadrados propios, validación, T, sensibilidad, segmentación, interpolación e integración
 - [x] Generación automática de gráficas y del PDF (`src/generar_informe.py`)
+- [x] `requirements.txt` con las versiones exactas de las librerías
+- [x] Confirmado: el enunciado pide PDF (no LaTeX), código Python y datos, todo por SAVIO
+- [x] Script `src/preparar_entrega.py` y ZIP `entrega/Proyecto_Ley_de_Moore.zip` (15 archivos, verificado)
 
 ## 1. Repositorio
 
@@ -83,7 +86,7 @@ Marquen cada tarea con `[x]` cuando esté lista.
 
 - [ ] Confirmar la fecha límite con el profesor
 - [ ] Confirmar con el profesor que se permite el equipo de 6 integrantes (el enunciado menciona hasta 3)
-- [ ] Reunir el PDF, el código y los datos (ambos CSV)
+- [x] Reunir el PDF, el código y los datos (ambos CSV) en `entrega/Proyecto_Ley_de_Moore.zip`
 - [ ] Subir todo por SAVIO (no se acepta por correo, Teams ni WhatsApp)
 
 ## Reparto

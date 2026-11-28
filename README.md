@@ -61,13 +61,17 @@ Proyecto-Procesamiento-Numerico/
 │   └── procesadores_embebidos.csv
 ├── src/
 │   ├── moore.py             # análisis numérico, gráficas y llamada al informe
-│   └── generar_informe.py   # construcción del PDF con reportlab
+│   ├── generar_informe.py   # construcción del PDF con reportlab
+│   └── preparar_entrega.py  # empaquetado para SAVIO
 ├── figuras/                 # 6 gráficas en PNG
 ├── informe/
 │   ├── Informe_Ley_de_Moore.pdf
 │   └── resultados.json      # cifras usadas por el PDF
+├── entrega/
+│   └── Proyecto_Ley_de_Moore.zip  # paquete listo para SAVIO
 ├── PENDIENTES.md
 ├── README.md
+├── requirements.txt
 └── .gitignore
 ```
 
@@ -77,7 +81,7 @@ Proyecto-Procesamiento-Numerico/
 - Librerías: `numpy`, `pandas`, `matplotlib`, `scipy`, `reportlab`
 
 ```bash
-pip install numpy pandas matplotlib scipy reportlab
+pip install -r requirements.txt
 ```
 
 ## Cómo ejecutar
@@ -122,13 +126,31 @@ Estas cifras se recalculan automáticamente al ejecutar `python src/moore.py`.
 
 El análisis de resultados, las conclusiones y la revisión final se hacen entre los seis integrantes. Equipo conformado por 4 estudiantes de Sistemas y 2 de Mecatrónica.
 
-## Entrega
+## Contenido de la entrega
 
-La entrega se hace únicamente por SAVIO, antes de la fecha límite (confirmar con el profesor), e incluye:
+El enunciado pide exactamente tres cosas: **programa en Python documentado, datos utilizados y un PDF con el análisis completo** (no pide LaTeX). Todo se entrega por **SAVIO**, antes de la fecha límite; no se acepta por correo, Teams ni WhatsApp.
 
-1. Programa en Python documentado.
-2. Los datos utilizados (ambos CSV y sus fuentes).
-3. PDF con el análisis completo (`informe/Informe_Ley_de_Moore.pdf`).
+Paquete preparado en `entrega/Proyecto_Ley_de_Moore.zip`:
+
+| Archivo/carpeta | Qué contiene | ¿Por qué se incluye |
+|---|---|---|
+| `src/moore.py` | Análisis numérico, gráficas y llamada al informe | Programa documentado (requisito 1) |
+| `src/generar_informe.py` | Construcción del PDF desde los resultados | Programa documentado (requisito 1) |
+| `src/preparar_entrega.py` | Generación reproducible del ZIP | Complemento del programa |
+| `requirements.txt` | Versiones exactas de las librerías | Permite reproducir el entorno |
+| `data/transistors-per-microprocessor.csv` | Serie de OWID/Rupp | Datos utilizados (requisito 2) |
+| `data/procesadores_embebidos.csv` | 14 chips con datasheet y fecha de consulta | Datos utilizados (requisito 2) |
+| `figuras/*.png` | 6 gráficas generadas por el código | Respaldan el PDF |
+| `informe/Informe_Ley_de_Moore.pdf` | Informe de 9 páginas | PDF con el análisis completo (requisito 3) |
+| `informe/resultados.json` | Cifras usadas por el PDF | Permite verificar el informe |
+| `README.md` | Instrucciones, fuentes e integrantes | Documentación del trabajo |
+
+`PENDIENTES.md` es control interno del equipo y no se incluye en el ZIP. Para regenerar el paquete:
+
+```bash
+python src/moore.py
+python src/preparar_entrega.py
+```
 
 ## Flujo de trabajo con Git
 
